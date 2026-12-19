@@ -689,3 +689,32 @@ h1 em { font-weight: inherit; color: var(--gold-light); }
 @media (max-width: 420px) {
   .contact-profile { align-items: flex-start; flex-direction: column; }
 }
+
+.contact .profile-link {
+  margin-block-start: .65rem;
+  color: var(--gold-light);
+}
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(180px, 26vw, 320px);
+  align-items: center;
+  gap: clamp(24px, 6vw, 80px);
+}
+.about-subtitle {
+  margin-block-start: .5rem;
+  color: var(--gold-light);
+  font-weight: 700;
+}
+.about-hero .intro { margin-block-start: 1rem; }
+.about-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #b59764;
+  border-radius: 12px;
+}
+.about-copy p + p { margin-block-start: .85rem; }
+@media (max-width: 670px) {
+  .about-hero { grid-template-columns: minmax(0, 1fr); }
+  .about-portrait { max-width: 220px; }
+}
