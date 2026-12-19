@@ -720,3 +720,42 @@ h1 em { font-weight: inherit; color: var(--gold-light); }
   .about-hero { grid-template-columns: minmax(0, 1fr); }
   .about-portrait { max-width: 220px; }
 }
+
+.about-timeline {
+  margin: 1.15rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.about-timeline li {
+  position: relative;
+  padding-inline-start: 1.1rem;
+  padding-block-end: 1.15rem;
+}
+.about-timeline li:last-child { padding-block-end: 0; }
+.about-timeline li::after {
+  content: "";
+  position: absolute;
+  inset-block: .6rem -.6rem;
+  inset-inline-start: 0;
+  border-inline-start: 1px solid #b59764;
+}
+.about-timeline li:last-child::after { display: none; }
+.about-timeline li::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset-block-start: .36rem;
+  inset-inline-start: -3px;
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: #b59764;
+}
+.about-timeline .timeline-date {
+  color: #694819;
+  font-size: .86rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.timeline-date bdi { white-space: nowrap; }
+.about-timeline h3 { margin: .16rem 0 0; font-size: 1rem; }
